@@ -1,8 +1,10 @@
 # LUMINAi Challenge: ADS-B transmitter identification
 
-Can the first 8 µs of an ADS-B radio burst tell you which aircraft sent it? Your team builds a classifier that sees only the preamble of a burst and predicts the sender.
+Can you tell which aircraft sent a recorded ADS-B burst? Choose your own features and model. You can use any part of the transmission, including the whole burst. Test on separate captures and explain which features your classifier relied on.
 
-The assignment, the background and the week plan are in the worksheet: [docs/adsb-worksheet.pdf](docs/adsb-worksheet.pdf).
+The worksheet describes the dataset in §6, suggests an approach in §7, and outlines the Friday presentation in §8. [Read the worksheet](docs/adsb-worksheet.pdf).
+
+**Never transmit on 1090 MHz.** If you make your own recordings, connect antennas only to ports marked RX2 and select RX2 for each receiver channel in software.
 
 ## Setup
 
@@ -19,19 +21,15 @@ You need git and Python 3.10 or newer.
 
    ```bash
    python -m venv .venv
-   source .venv/bin/activate        # Windows: .venv\Scripts\activate
+   source .venv/bin/activate        # PowerShell: .\.venv\Scripts\Activate.ps1
    pip install -r requirements.txt
    ```
 
-3. Copy the recordings. Your instructor hands out the IQ files and the database. Copy them into the folder `iq_recordings/` so that this file exists:
-
-   ```text
-   iq_recordings/recordings.sqlite3
-   ```
+3. Your instructor supplies the raw `.c64` recordings, `recordings.sqlite3`, and the file list `dataset.txt`. Place them together in `iq_recordings/` and keep the original filenames. The IQ files total about 125 GiB.
 
    The IQ files are far too large for git. `.gitignore` keeps everything in this folder out of git except the placeholder `.gitkeep`, so never force-add the recordings.
 
-4. Check your setup with Task 1 of the worksheet. Run its code from the root of the repository. The computed index must be 51,604,714.
+4. To check your setup, run the example in §7.1, “Reading a burst,” from the repository root. For detection 10 the expected file-relative index is 51,604,714.
 
 ## Libraries
 
@@ -41,30 +39,30 @@ You need git and Python 3.10 or newer.
 
 | Path | Content | In git |
 |---|---|---|
-| `docs/adsb-worksheet.pdf` | Assignment, background, week plan | yes |
-| `iq_recordings/` | IQ files and `recordings.sqlite3` from your instructor | folder yes, contents **no** |
+| `docs/adsb-worksheet.pdf` | Student worksheet and Friday presentation brief | yes |
+| `docs/adsb-worksheet.typ` | Typst source for the worksheet | yes |
+| `docs/images/` | Four figures used by the worksheet | yes |
+| `iq_recordings/` | IQ files, SQLite index, and file list from your instructor | folder yes, contents **no** |
 | `requirements.txt` | Python libraries | yes |
 
-Suggested folders for your own work. Create them when you need them:
+To rebuild the worksheet, run `typst compile docs/adsb-worksheet.typ` from the repository root.
+
+Suggested folders for your own work
 
 | Path | Content |
 |---|---|
-| `src/` | Shared Python code: dataset, split, features, evaluation |
+| `src/` | Shared Python code for loading data, splitting captures, extracting features, and evaluating models |
 | `notebooks/` | Exploration and plots |
 | `results/` | Figures and tables for Friday's presentation |
 
 ## Working as a team
 
-- **Plan.** Agree on Monday who works on what. Section 6 of the worksheet has a suggested plan.
+- **Plan.** Agree on Monday who works on what. Section 7 suggests one way to get started.
 - **Generated data stays local.** `.gitignore` excludes `*.npy` and `*.npz`. Commit the code that writes your dataset file instead, so that everyone can create the file on their own machine.
 - **Small steps.** Pull before you start, commit small working steps and push often. If two people change the same file, work on a branch and merge it once your code runs.
 
-## The one rule
-
-Predict from the preamble only: the 32 complex samples at the start of each burst. Message contents, addresses, filenames and timestamps may be used to select, locate, label and group examples, but never as features.
-
 ## License
 
-This repository is public. Everything you push is visible to everyone and is published under the [MIT License](LICENSE), so never commit passwords, tokens or personal data.
+The project uses the [MIT License](LICENSE), with an exception for the worksheet PDF. Figure 1 is the worksheet author’s screenshot of traffic near Frankfurt am Main on [Flightradar24](https://www.flightradar24.com/).
 
-The worksheet `docs/adsb-worksheet.pdf` is not covered by the MIT License. It contains third-party material: Figure 1 is © Flightradar24 AB.
+This repository is public. Keep passwords, tokens and personal data out of commits.

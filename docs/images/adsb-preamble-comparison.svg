@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="132" viewBox="0 0 760 132">
+<!-- Source: 20261102T140839.263254Z_3D1FBB_f50fd869.c64, preamble starts at sample 47067385. -->
+<text x="192" y="17" text-anchor="middle" font-family="DejaVu Sans" font-size="17" fill="#24354b">Aircraft A</text>
+<rect x="34" y="25" width="20" height="62" fill="#e7edee"/>
+<rect x="74" y="25" width="20" height="62" fill="#e7edee"/>
+<rect x="174.0" y="25" width="20" height="62" fill="#e7edee"/>
+<rect x="214.0" y="25" width="20" height="62" fill="#e7edee"/>
+<path d="M34 25V87H354" fill="none" stroke="#718094"/>
+<polyline points="34,48.54 44,27.21 54,77.23 64,78.41 74,46.37 84,27.00 94,75.47 104,84.31 114,82.68 124,86.64 134,84.42 144,84.44 154,81.04 164,78.98 174,49.63 184,33.30 194,76.62 204,82.83 214,46.86 224,27.30 234,80.95 244,86.08 254,84.95 264,84.41 274,85.00 284,85.92 294,85.84 304,86.62 314,81.09 324,83.01 334,82.51 344,84.41" fill="none" stroke="#176663" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="34" y="106" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#24354b">0</text>
+<text x="114" y="106" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#24354b">2</text>
+<text x="194" y="106" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#24354b">4</text>
+<text x="274" y="106" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#24354b">6</text>
+<text x="354" y="106" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#24354b">8</text>
+<text x="194" y="127" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#24354b">Time from preamble start (µs)</text>
+<!-- Source: 20261102T135803.005246Z_3EB7B5_834bfc6b.c64, preamble starts at sample 60365671. -->
+<text x="572" y="17" text-anchor="middle" font-family="DejaVu Sans" font-size="17" fill="#24354b">Aircraft B</text>
+<rect x="414" y="25" width="20" height="62" fill="#e7edee"/>
+<rect x="454" y="25" width="20" height="62" fill="#e7edee"/>
+<rect x="554.0" y="25" width="20" height="62" fill="#e7edee"/>
+<rect x="594.0" y="25" width="20" height="62" fill="#e7edee"/>
+<path d="M414 25V87H734" fill="none" stroke="#718094"/>
+<polyline points="414,49.18 424,38.22 434,76.38 444,79.86 454,48.77 464,36.96 474,77.49 484,77.82 494,81.73 504,84.12 514,83.80 524,82.21 534,80.23 544,81.16 554,43.92 564,40.42 574,76.00 584,76.75 594,57.36 604,27.00 614,79.30 624,77.34 634,82.57 644,81.87 654,82.50 664,82.83 674,82.18 684,83.23 694,82.40 704,78.62 714,79.57 724,82.65" fill="none" stroke="#735093" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="414" y="106" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#24354b">0</text>
+<text x="494" y="106" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#24354b">2</text>
+<text x="574" y="106" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#24354b">4</text>
+<text x="654" y="106" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#24354b">6</text>
+<text x="734" y="106" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#24354b">8</text>
+<text x="574" y="127" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#24354b">Time from preamble start (µs)</text>
+</svg>

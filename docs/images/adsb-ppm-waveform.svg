@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="223" viewBox="0 0 840 223" font-family="DejaVu Sans,sans-serif" fill="#203047">
+<rect x="105" y="14" width="174" height="143" fill="#f2f7f7"/>
+<path d="M105 14V157" stroke="#718094"/>
+<path d="M192.0 52V150" stroke="#a9b5c0" stroke-dasharray="4 4"/>
+<text x="192.0" y="37" text-anchor="middle" font-size="21" font-weight="bold">1</text>
+<rect x="279" y="14" width="174" height="143" fill="#fafcfc"/>
+<path d="M279 14V157" stroke="#718094"/>
+<path d="M366.0 52V150" stroke="#a9b5c0" stroke-dasharray="4 4"/>
+<text x="366.0" y="37" text-anchor="middle" font-size="21" font-weight="bold">0</text>
+<rect x="453" y="14" width="174" height="143" fill="#f2f7f7"/>
+<path d="M453 14V157" stroke="#718094"/>
+<path d="M540.0 52V150" stroke="#a9b5c0" stroke-dasharray="4 4"/>
+<text x="540.0" y="37" text-anchor="middle" font-size="21" font-weight="bold">1</text>
+<rect x="627" y="14" width="174" height="143" fill="#fafcfc"/>
+<path d="M627 14V157" stroke="#718094"/>
+<path d="M714.0 52V150" stroke="#a9b5c0" stroke-dasharray="4 4"/>
+<text x="714.0" y="37" text-anchor="middle" font-size="21" font-weight="bold">0</text>
+<path d="M801 14V157M105 157H811l-6-4m6 4-6 4" fill="none" stroke="#718094"/>
+<text x="89" y="37" text-anchor="end" font-size="16">Input bits</text>
+<path d="M105 135 V76 H192.0 V135 H279.0 V135 H366.0 V76 H453.0 V76 H540.0 V135 H627.0 V135 H714.0 V76 H801.0 V135" stroke="#176663" stroke-width="4" fill="none"/>
+<text x="89" y="82" text-anchor="end" font-size="16">On</text>
+<text x="89" y="141" text-anchor="end" font-size="16">Off</text>
+<text x="105" y="181" text-anchor="middle" font-size="15">0</text>
+<text x="279" y="181" text-anchor="middle" font-size="15">1</text>
+<text x="453" y="181" text-anchor="middle" font-size="15">2</text>
+<text x="627" y="181" text-anchor="middle" font-size="15">3</text>
+<text x="801" y="181" text-anchor="middle" font-size="15">4</text>
+<text x="453" y="213" text-anchor="middle" font-size="16">Time from start of example bit sequence (µs)</text>
+</svg>
