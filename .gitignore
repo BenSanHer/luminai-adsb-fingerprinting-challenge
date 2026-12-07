@@ -1,0 +1,20 @@
+# Recordings: far too large for git. Copy them locally (see README).
+# The folder itself stays in git through its placeholder .gitkeep.
+iq_recordings/*
+!iq_recordings/.gitkeep
+*.c64
+*.sqlite3
+
+# Generated data: create it locally with the team's code.
+*.npy
+*.npz
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Operating systems
+.DS_Store
+Thumbs.db
