@@ -62,3 +62,9 @@ Suggested folders for your own work. Create them when you need them:
 ## The one rule
 
 Predict from the preamble only: the 32 complex samples at the start of each burst. Message contents, addresses, filenames and timestamps may be used to select, locate, label and group examples, but never as features.
+
+## License
+
+This repository is public. Everything you push is visible to everyone and is published under the [MIT License](LICENSE), so never commit passwords, tokens or personal data.
+
+The worksheet `docs/adsb-worksheet.pdf` is not covered by the MIT License. It contains third-party material: Figure 1 is © Flightradar24 AB.
