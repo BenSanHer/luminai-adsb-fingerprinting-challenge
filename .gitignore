@@ -10,6 +10,7 @@ iq_recordings/*
 *.npz
 
 # Python
+.conda/
 .venv/
 __pycache__/
 *.pyc
